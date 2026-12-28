@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated reports
+reports/*.json
+
+# Generated logs
+logs/*.log
+
+# Local test images and folders
+test_images/
+empty_test/
+
+# Virtual environments
+venv/
+.venv/
