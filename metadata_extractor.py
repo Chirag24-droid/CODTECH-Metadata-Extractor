@@ -3,7 +3,7 @@ import os
 import json
 import logging
 from datetime import datetime
-from PIL import Image, ExifTags, UnidentifiedImageError 
+from PIL import Image, ExifTags, UnidentifiedImageError
 
 REPORTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reports")
 os.makedirs(REPORTS_DIR, exist_ok=True)
@@ -73,7 +73,7 @@ def save_report(metadata):
 
     print("\n[+] JSON report saved successfully!")
     print("Report location:", report_path)
-    
+
 
 def analyze_privacy(metadata):
     """Identify potentially sensitive information in image metadata."""
@@ -88,7 +88,6 @@ def analyze_privacy(metadata):
 
     # Check for date and time information
     exif_data = metadata.get("exif", {})
-
     if "DateTime" in exif_data:
         risks.append(
             "Date and time information found. It may reveal when the photo was taken."
